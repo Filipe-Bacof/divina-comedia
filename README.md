@@ -24,7 +24,7 @@ A *Divina Comédia* de Dante Alighieri tem mais de 14 mil versos em tercetos rim
 
 Cada livro do poema virou **um único conto**, do tamanho de um capítulo, narrado em primeira pessoa pelo próprio Dante, já de volta da viagem, numa linguagem de hoje. O foco não está na teologia nem na geografia do além. Está nas reações humanas: vertigem, náusea, desmaio, vergonha, riso fora de hora, e a palavra que falta quando o que se viu é grande demais.
 
-## Os três capítulos
+## Versão 1 — Os três capítulos
 
 | | Capítulo | Tom | Palavras |
 |:-:|---|---|--:|
@@ -33,6 +33,28 @@ Cada livro do poema virou **um único conto**, do tamanho de um capítulo, narra
 | ✨ | **[Paraíso](03-paraiso.md)**<br><sub>*O que eu não consigo contar*</sub> | O livro onde a linguagem falha. A beleza de Beatriz como único relógio da subida, a Terra vista do alto do tamanho de uma lentilha e, no fim, a desistência das palavras. | ~5.400 |
 
 Os textos em Markdown são a versão "crua". O **PDF** é a edição montada, com diagramação e imagens.
+
+## Versão 2 — Pelos olhos de quem guiou
+
+📖 **[Ler a versão 2](versao-2-virgilio-e-beatriz.md)** · 9 capítulos · ~17.500 palavras · um único arquivo
+
+A mesma viagem, contada agora por **Virgílio** e **Beatriz** em vez de Dante. Os guias entendem o que Dante não entende, mas cada um bate no próprio limite.
+
+| Livro | Capítulo | Narrador |
+|---|---|---|
+| 🔥 Inferno | 1. A mulher que desceu ao Limbo | Virgílio |
+| | 2. As portas que não se abriram para mim | Virgílio |
+| | 3. O fundo de tudo | Virgílio |
+| ⛰️ Purgatório | 4. Estrangeiro na praia | Virgílio |
+| | 5. A lanterna nas costas | Virgílio |
+| | 6. O nome dele | Beatriz |
+| ✨ Paraíso | 7. Subir sem perceber | Beatriz |
+| | 8. A cruz, a águia e a eira | Beatriz |
+| | 9. O que eu vi no rosto dele | Beatriz |
+
+- **Virgílio** conhece o inferno de cor e é estrangeiro no Purgatório. Ele leva Dante para conhecer o Limbo, que é a sua casa eterna, é humilhado nas portas de Dite e fica sem resposta diante da procissão no Éden. Ao sair do túnel, vê estrelas pela primeira vez em 1.300 anos.
+- **Beatriz** vê em Deus e lê cada pensamento de Dante antes que ele fale. A dureza dela no Éden é amor que ainda não pode ser doce. Em Saturno ela esconde o próprio sorriso para não matá-lo. Na visão final, ela não vê mais o que se passa dentro dele e só pode olhar o rosto dele.
+- O capítulo 6 recomeça no instante em que Virgílio vai embora, e a mesma cena aparece pelos dois lados.
 
 ## Como foi feito
 
@@ -47,6 +69,7 @@ Os textos em Markdown são a versão "crua". O **PDF** é a edição montada, co
 ├── 01-inferno.md                       # Conto I
 ├── 02-purgatorio.md                    # Conto II
 ├── 03-paraiso.md                       # Conto III
+├── versao-2-virgilio-e-beatriz.md      # Versão 2: 9 capítulos narrados por Virgílio e Beatriz
 ├── A Divina Comédia — De um jeito ... .pdf   # Edição ilustrada (download acima)
 ├── A Divina Comedia - Dante Alighieri.pdf    # Texto original usado como referência
 └── .obsidian/                          # Configuração do vault do Obsidian
